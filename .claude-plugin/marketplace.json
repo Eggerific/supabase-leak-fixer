@@ -1,0 +1,11 @@
+{
+  "name": "supabase-leak-fixer",
+  "owner": { "name": "Eggerific" },
+  "plugins": [
+    {
+      "name": "supabase-leak-fixer",
+      "source": "./",
+      "description": "Find and fix data leaks in AI-built Supabase apps, then prove the fix."
+    }
+  ]
+}

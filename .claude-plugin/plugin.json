@@ -1,0 +1,8 @@
+{
+  "name": "supabase-leak-fixer",
+  "description": "Find and fix data leaks in AI-built Supabase apps (open RLS, permissive policies, leaked keys), then prove the fix with an anonymous read test.",
+  "version": "0.1.0",
+  "author": { "name": "Eggerific" },
+  "license": "MIT",
+  "keywords": ["supabase", "security", "rls", "vibe-coding", "lovable", "bolt"]
+}
