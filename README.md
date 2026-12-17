@@ -50,7 +50,7 @@ node skills/supabase-leak-fixer/scripts/scan_secrets.mjs ./my-app
 
 ## Want a second pair of eyes?
 
-<!-- STRIPE_LINK: TEST-mode link below. Swap for the live Payment Link before the repo goes public. -->
-I'll review your skill's findings and fix migration and reply within 48 hours: **$19**, [book a review](https://buy.stripe.com/test_00w8wRctr3N04gbeYb4Ja00).
+<!-- STRIPE_LINK: live link goes here. Test-mode link (do not publish): https://buy.stripe.com/test_00w8wRctr3N04gbeYb4Ja00 -->
+I'll review your skill's findings and fix migration and reply within 48 hours: **$19**. Booking opens soon; for now, open an issue.
 
 MIT licensed. Issues and PRs welcome.
